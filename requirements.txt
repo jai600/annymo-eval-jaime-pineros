@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+sqlalchemy
+gspread
+oauth2client
+dotenv
+notion_client
+email-validator

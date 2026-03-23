@@ -1,0 +1,55 @@
+# 🔥 Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 🔥 Entornos virtuales
+venv/
+env/
+wav2lip_env/
+.venv/
+
+# 🔥 Archivos de entorno (claves)
+.env
+.env.*
+credentials.json
+*.key
+*.pem
+
+# 🔥 Logs
+*.log
+
+# 🔥 Archivos temporales
+temp/
+tmp/
+*.tmp
+
+# 🔥 Wav2Lip outputs
+results/
+*.mp4
+*.avi
+*.wav
+
+# 🔥 Jupyter
+.ipynb_checkpoints/
+
+# 🔥 VS Code
+.vscode/
+
+# 🔥 Sistema
+.DS_Store
+Thumbs.db
+
+# 🔥 Compilación / build
+build/
+dist/
+*.egg-info/
+
+# 🔥 Cache de Python
+.pytest_cache/
+.mypy_cache/
+
+# 🔥 Archivos grandes (opcional)
+*.pt
+*.pth
